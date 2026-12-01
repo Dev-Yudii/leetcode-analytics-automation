@@ -182,5 +182,21 @@
   {
     "id": 46,
     "name": "Hash Function"
+  },
+  {
+    "id": 47,
+    "name": "Least Common Multiple"
+  },
+  {
+    "id": 48,
+    "name": "Euclidean Algorithm"
+  },
+  {
+    "id": 49,
+    "name": "Greatest Common Divisor"
+  },
+  {
+    "id": 50,
+    "name": "Inclusion-Exclusion Principle"
   }
 ]
