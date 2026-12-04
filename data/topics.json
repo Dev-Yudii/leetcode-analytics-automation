@@ -198,5 +198,13 @@
   {
     "id": 50,
     "name": "Inclusion-Exclusion Principle"
+  },
+  {
+    "id": 51,
+    "name": "Topological Sort"
+  },
+  {
+    "id": 52,
+    "name": "Directed Acyclic Graph"
   }
 ]
