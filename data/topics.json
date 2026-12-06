@@ -206,5 +206,17 @@
   {
     "id": 52,
     "name": "Directed Acyclic Graph"
+  },
+  {
+    "id": 53,
+    "name": "Eulerian Circuit"
+  },
+  {
+    "id": 54,
+    "name": "Eulerian Path"
+  },
+  {
+    "id": 55,
+    "name": "Semi-Eulerian Graph"
   }
 ]
